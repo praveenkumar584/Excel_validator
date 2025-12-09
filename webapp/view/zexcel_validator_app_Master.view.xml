@@ -1,0 +1,9 @@
+<mvc:View controllerName="zexcelvalidatorapp.controller.zexcel_validator_app_Master"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+
+    
+    </Page>
+</mvc:View>
